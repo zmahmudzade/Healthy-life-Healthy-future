@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrudentLife</title>
+  <link rel="icon" type="image/svg" href="logo.svg">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" 
+  rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <header id="mainHeader">
+      <div class="logo">PrudentLife</div>
+
+    <nav>
+  <ul class="menu">
+    <li class="menu-item">
+      <button id="homeButton" class="btn home-button" type="button">Home</button>
+    </li>
+
+    <li class="menu-item dropdown">
+      <button id="solutionsButton" class="btn dropdown-button" type="button">Solutions ▾</button>
+      <ul id="solutionsMenu" class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Personal Insurance</a></li>
+        <li><a class="dropdown-item" href="#">Business Insurance</a></li>
+        <li><a class="dropdown-item" href="#">Life & Health Plans</a></li>
+        <li><a class="dropdown-item" href="#">Claims Assistance</a></li>
+      </ul>
+    </li>
+
+    <li class="menu-item dropdown">
+      <button id="serveButton" class="btn dropdown-button" type="button">Who we serve ▾</button>
+      <ul id="serveMenu" class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Families</a></li>
+        <li><a class="dropdown-item" href="#">Small Businesses</a></li>
+        <li><a class="dropdown-item" href="#">Retirees</a></li>
+      </ul>
+    </li>
+
+    <li id="resource">
+      <button id="resourceButton" class="btn dropdown-button" type="button">
+        Resource 
+      </button>
+    </li>
+    <li class="menu-item">
+      <button id="aboutUsButton" class="btn dropdown-button" type="button">
+        About Us
+      </button>
+          <div id="aboutModal" class="modal">
+             <div class="modal-content">
+               <span class="close">&times;</span>
+                   <h2>Haqqımızda</h2>
+                      <p>
+                           PrudentLife — müştərilərinə sığorta sahəsində sadə, aydın və etibarlı xidmət təqdim edən bir şirkətdir. Bizim məqsədimiz həyatınızı daha güvənli etməkdir. 
+                       </p>
+                        <p>
+                           Biz fərdi və biznes müştərilər üçün geniş sığorta planları təklif edirik. Komandamız peşəkar, şəffaf və hər zaman sizin yanınızdadır.
+                       </p>
+                </div>
+           </div>
+    </li>
+    <li class="menu-item">
+      <button id="contactUsButton" class="btn dropdown-button" type="button">
+        Contact Us
+      </button>
+            <div id="contactUsModal" class="modal">
+                  <div class="modal-texts">
+                       <span class="closeBtn">&times;</span>
+                          <h2>Contact Us</h2>
+                    <ul class="social-links">
+                      <li><i class="fa-brands fa-instagram"></i> Instagram: @PrudentLife</li>
+                      <li><i class="fa-brands fa-facebook"></i> Facebook: PrudentLife</li>
+                      <li><i class="fa-brands fa-whatsapp"></i> WhatsApp: +994 50-123-45-67</li>
+                    </ul>
+                  </div>
+             </div>
+    </li>
+  </ul>
+</nav>
+
+
+    </header>
+  </div>
+ <script src="script.js" defer></script>
+</body>
+</html>
+
+  <section class="editor-section">
+    <form class="editor-form">
+      <h1>Find a local agent</h1>
+      <p>Enter your ZIP code to get started</p>
+      <input type="text" placeholder="Enter ZIP code here" />
+      <button class="start-quote">Start Quote</button>
+    </form> 
+  </section>
+
+  <section class="keeping-section">
+  <h5>Keeping Insurance Simple <br> and Understandable</h5>
+  <p>Our team at PrudentLife is dedicated to demystifying <br>
+     insurance.We are commited to delivering <br>
+     straightfoward policies and a seamless experience,so <br>
+     you can trust that your protection is always clear and <br>
+     never complicated
+  </p>
+   <div class="allbox">
+  <div class="box1">
+    <div class="pul"><i class="fas fa-money-bill-wave"></i></div>
+    <h3>Great coverage at a <br> great price</h3>
+  </div>
+
+  <div class="box2">
+    <div class="kontakt"><i class="fas fa-user"></i></div>
+    <h3>Sold exclusively through <br> our agents</h3>
+  </div>
+
+  <div class="box3">
+    <div class="diaqnoz"><i class="fas fa-chart-bar"></i></div>
+    <h3>Trusted financial strength</h3>
+  </div>
+</div>
+
+<div id="infoModal" class="modal-overlay">
+  <div class="modal-box">
+    <span class="closeModal">&times;</span>
+    <div id="modalInfo"></div>
+  </div>
+</div>
+  <div class="melumatlartoplumu">
+    <div class="melumatlar">
+      <div class="melumat">20+</div>
+      <div class="melumat-text">Years of Experience</div>
+    </div>
+
+    <div class="melumatlar">
+      <div class="melumat">90%</div>
+      <div class="melumat-text">Client Satisfaction Rate</div>
+    </div>
+    
+    <div class="melumatlar">
+    <div class="melumat">$100+</div>
+    <div class="melumat-text">Average Annual Savings</div>
+  </div>
+  <div class="melumatlar">
+    <div class="melumat">30+</div>
+    <div class="melumat-text">Countries worldwide</div>
+  </div>
+</div>
+  </div>
+  </section>
+
+<section class="business">
+  <h6>Insurance for your car and <br>home---plus all the fun stuff <br>in between</h6>
+  <p>Learn more about the products we offer,then connect with a <br>local Safeco agent to 
+  learn about the best coverage options <br>and pricising for you.</p>
+
+<div class="umumibox">
+ <div class="boxlar">
+   <div class="boks"><i class="fas fa-car"></i></div>
+   <div class="bokstext">Vehicle</div>
+   <div class="sagaox"><i class="fas fa-arrow-right"></i></div>
+   <div class="boksbalaca">Whether you're on the road or the water we're</br>
+   here to help you get the insurance you need.</div>
+ </div>
+
+
+ <div class="boxlar">
+   <div class="boks"><i class="fas fa-home"></i></div>
+   <div class="bokstext">Home</div>
+   <div class="sagaox"><i class="fas fa-arrow-right"></i></div>
+   <div class="boksbalaca">We can help with insurance for your home and </br>
+   belongings whether you own or rent.</div>
+ </div>
+
+ <div class="boxlar">
+   <div class="boks"><i class="fas fa-briefcase"></i></div>
+   <div class="bokstext">Business</div>
+   <div class="sagaox"><i class="fas fa-arrow-right"></i></div>
+   <div class="boksbalaca">Business insurance can be tricky.Finding the </br>
+   right protection doesn't have to be.</div>
+ </div>
+</div>
+</section>
+<section class="quick">
+<div class="sozler">
+  <h1>Quick access to all things PrudentLife</h1>
+  <div class="pelementi">  <p>it's easy to view ID cards,pay bills and acces policy information online with </br>
+  with our self-service tools.</p></div>
+</div>
+
+<div class="qutular">
+  <div class="qutu-item">
+    <div class="qutu"><i class="fas fa-user"></i></div>
+     <div class="qututext">
+     <div class="qutubas">My</div>
+     <div class="qutubas">Account</div>
+    </div>
+    <div class="qutubalaca">
+      Manage your policies, pay your bill and get ID cards, all in<br> one place
+    </div>
+  </div>
+
+  <div class="qutu-item">
+    <div class="qutu"><i class="fas fa-envelope"></i></div>
+    <div class="qututext">
+     <div class="qutubas">Start</div>
+     <div class="qutubas">a claim</div>
+    </div>
+    <div class="qutubalaca">
+      Get life back on track in no time with 24/7 claims support <br> file or track a claim
+    </div>
+  </div>
+</div>
+  
+<div class="download">
+    <div class="sekil">
+      <img src="https://laurenhilleryphotography.com/wp-content/uploads/2021/06/NewWebsite-8-scaled.jpg"/>
+    </div>
+ 
+  <div class="sozbirikicem">
+    <div class="sozbiriki">
+      <i class="fa-solid fa-check"></i>Get ID cards
+    </div>
+
+    <div class="sozbiriki">
+      <i class="fa-solid fa-check"></i>File a claim
+    </div>
+  </div>
+
+  <div class="sozucdordcem">
+    <div class="sozucdord">
+      <i class="fa-solid fa-check"></i>Call for roadside assistance
+    </div>
+
+    <div class="sozucdord">
+      <i class="fa-solid fa-check"></i>Pay your bill
+    </div>
+  </div>
+
+  <div class="basliqlar">
+    <h1>Stay connected with <br> the our mobile app</h1>
+    <p>Get ID cards,policy information and <br> 24/7roadside assistance</p>
+    <button class="knopka">Download app</button>
+
+      <div id="appModal" class="window">
+          <div class="modal-information">
+             <span class="closeAppModal">&times;</span>
+                <h2>Our Mobile App</h2>
+                        <p>Access your policies, track claims, and get support anytime, anywhere. Our app is available for both Android and iOS.</p>
+                      <div class="download-links">
+                         <a href="#" target="_blank">📱 Download for Android</a><br>
+                         <a href="#" target="_blank">🍎 Download for iOS</a>
+                      </div>
+          </div>
+      </div>
+
+  </div>
+</div>
+
+<div class="sair">
+   <div class="sairsozu"><blockquote>
+      <i class="fas fa-quote-left"></i>
+      I've been with PrundentLife for years, and their service is simply<br>
+      outstanding. Their commitment to 'Always clear, never complicated' is <br>
+      more than just a motto; it's the reality of my experience. PrudentLife gives <br>
+      me peace of mind like no other.
+      <i class="fas fa-quote-right"></i>
+    </blockquote>
+   </div>
+   <div class="sairozu"><p>Bima andara</p></div>
+   <div class="sairisi"><p>Property Developer</p></div>
+</div>
+
+<div class="klaviatura">
+  <div class="herikisi">
+    <div class="helementi">
+     <h1>Start with a quote — <br>
+                  finish with an agent</h1>
+  </div>
+  <div class="pherfi">
+    <p>Get ID cards, policy information and 24/7 <br>
+      roadside assistance</p>
+   </div>    
+  </div>
+  <div class="heminonnan">
+      <h2>Find a local agent</h2>
+      <p>Enter your ZIP code to get started</p>
+      <input type="text" placeholder="Enter ZIP code here" />
+      <button class="start-quote">Start Quote</button>
+  </div>
+   
+  </div>
+</div>
+
+<footer class="enson">
+    <div class="logo">PrudentLife</div>
+    <div class="aciqlama">Always clear and never complicated</div>
+
+    <div class="linkler">
+      <div class="sutun">
+        <h4>Quick links</h4>
+        <ul>
+          <li>Help & support</li>
+          <li>Claims</li>
+          <li>Resources</li>
+          <li>Sitemap</li>
+          <li>Insurance coverages</li>
+        </ul>
+      </div>
+
+      <div class="sutun">
+        <h4>Insurances</h4>
+        <ul>
+          <li>Home insurance</li>
+          <li>Car insurance</li>
+          <li>Motorcycle insurance</li>
+          <li>Life insurance</li>
+          <li>Business insurance</li>
+        </ul>
+      </div>
+
+      <div class="sutun">
+        <h4>Company</h4>
+        <ul>
+          <li>About us</li>
+          <li>Join with us</li>
+          <li>Download app</li>
+          <li>Customer support</li>
+        </ul>
+      </div>
+
+      <div class="sutun">
+        <h4>Legals</h4>
+        <ul>
+          <li>Terms of use</li>
+          <li>Privacy policy</li>
+          <li>Security policy</li>
+          <li>Member rights</li>
+        </ul>
+      </div>
+    </div>
+     <div id="allrights">
+    © 2025 ZiyaDev. All rights reserved.
+  </div>
+</footer>
+
+</div>
+
+  <script src="sitee.js"></script>
+</body>
+</html>
